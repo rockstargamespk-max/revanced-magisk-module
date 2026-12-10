@@ -1,6 +1,6 @@
 {
-  "version": "v21.49.124 (patches dev.6.mpp)",
-  "versionCode": 51,
-  "zipUrl": "https://github.com/rockstargamespk-max/revanced-magisk-module/releases/download/51/youtube-morphe-module-v21.49.124-arm64-v8a.zip",
+  "version": "v21.49.127-SECONDARY (patches dev.9.mpp)",
+  "versionCode": 52,
+  "zipUrl": "https://github.com/rockstargamespk-max/revanced-magisk-module/releases/download/52/youtube-morphe-module-v21.49.127-SECONDARY-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/rockstargamespk-max/revanced-magisk-module/update/build.md"
 }
